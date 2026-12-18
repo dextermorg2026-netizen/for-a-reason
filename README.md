@@ -1,1 +1,1 @@
-![Sunflower](images/sunflower.png)
+![Sunflower](sunflower.jpg)
